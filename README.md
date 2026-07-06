@@ -13,6 +13,11 @@ The repository is divided into three production-ready animation concepts:
 3. **Jelly Ball Soft-Body Dynamics (`jellyBall`):** Focuses on continuous deformation physics, squash-and-stretch behaviors, and pressure solvers mimicking organic/elastic soft-body objects impacting static colliders.
 
 ---
+<img width="800" height="450" alt="Anim1" src="https://github.com/user-attachments/assets/81506ace-1ac7-48d4-9e29-9cdca24115b8" />
+
+<img width="800" height="450" alt="Anim2" src="https://github.com/user-attachments/assets/af3eb405-1b8a-4c40-8872-8aa2a86b8784" />
+
+<img width="800" height="450" alt="Anim3" src="https://github.com/user-attachments/assets/bb573066-dfab-4790-b0bb-c10401a41578" />
 
 ## 🛠️ Project Structure
 
